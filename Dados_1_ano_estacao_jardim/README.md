@@ -5,6 +5,7 @@
 - **Orientador:** Prof. Dr. Rodrigo Capobianco Guido
 - **Dissertação:** https://hdl.handle.net/11449/325262
 - **Local:** jardim residencial junto à APP do condomínio Ibiti Royal Park, Sorocaba/SP (coordenadas exatas omitidas por privacidade)
+- **DOI (Zenodo):** [10.5281/zenodo.25307534](https://doi.org/10.5281/zenodo.25307534)
 - **Licença dos dados da estação do jardim:** CC BY 4.0 (uso livre com citação do autor)
 
 ## Conteúdo da pasta
@@ -62,4 +63,4 @@ Fonte: Instituto Nacional de Meteorologia (INMET), https://tempo.inmet.gov.br, e
 O jardim foi em média +0,71 °C mais quente que Sorocaba no ano (mais de +1 °C no verão, com pico de +2,5 °C às 14h; −0,4 °C no inverno) e 4 a 6% mais úmido de dezembro a abril. Detalhes no relatório em PDF.
 
 ## Como citar
-Silva, L. R. da. Estação meteorológica do jardim com sensor DHT22 – 1 ano de dados de temperatura e umidade, Ibiti Royal Park, Sorocaba/SP, 17/12/2025 a 16/12/2026 [conjunto de dados]. 2026. Licença CC BY 4.0. https://github.com/Levi1959/Master
+Silva, L. R. da. Estação meteorológica do jardim com sensor DHT22 – 1 ano de dados de temperatura e umidade, Ibiti Royal Park, Sorocaba/SP, 17/12/2025 a 16/12/2026 [conjunto de dados]. Versão v1.0-dados-1-ano. Zenodo, 2026. Licença CC BY 4.0. DOI: https://doi.org/10.5281/zenodo.25307534
