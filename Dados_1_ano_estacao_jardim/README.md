@@ -1,11 +1,11 @@
 # Estação meteorológica do jardim – 1 ano de dados com o sensor DHT22 (17/12/2025 a 16/12/2026)
 
-**Projeto:** Análise embarcada de dados de temperatura e umidade da Área de Preservação Permanente do Ibiti Royal Park
-**Autor:** Levi Rodrigues da Silva – Mestre em Engenharia Elétrica (UNESP, ICT Sorocaba) · ORCID 0009-0002-6473-9413
-**Orientador:** Prof. Dr. Rodrigo Capobianco Guido
-**Dissertação:** https://hdl.handle.net/11449/325262
-**Local:** jardim residencial junto à APP do condomínio Ibiti Royal Park, Sorocaba/SP (coordenadas exatas omitidas por privacidade)
-**Licença dos dados da estação do jardim:** CC BY 4.0 (uso livre com citação do autor)
+- **Projeto:** Análise embarcada de dados de temperatura e umidade da Área de Preservação Permanente do Ibiti Royal Park
+- **Autor:** Levi Rodrigues da Silva – Mestre em Engenharia Elétrica (UNESP, ICT Sorocaba) · ORCID 0009-0002-6473-9413
+- **Orientador:** Prof. Dr. Rodrigo Capobianco Guido
+- **Dissertação:** https://hdl.handle.net/11449/325262
+- **Local:** jardim residencial junto à APP do condomínio Ibiti Royal Park, Sorocaba/SP (coordenadas exatas omitidas por privacidade)
+- **Licença dos dados da estação do jardim:** CC BY 4.0 (uso livre com citação do autor)
 
 ## Conteúdo da pasta
 
